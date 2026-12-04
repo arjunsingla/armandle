@@ -1,4 +1,4 @@
-const secretMessage = "hunts".toUpperCase();
+const secretMessage = "marry".toUpperCase();
 const NUMBER_OF_GUESSES = 6;
 
 const secretWord = secretMessage.replaceAll(" ", ""); // the secret message without spaces
